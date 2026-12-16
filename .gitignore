@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+dist/
+build/
+
+# macOS
+.DS_Store
+
+# Sample videos and outputs
+sample/
+
+# IDE
+.vscode/
+.idea/
